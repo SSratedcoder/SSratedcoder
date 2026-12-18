@@ -1,36 +1,28 @@
-# 👋 Hey, I'm Mateus!
+# Hi, I'm Mateus — @SSratedcoder
 
-I'm **SSratedcoder**, a developer from Brazil.
+Developer based in Brazil, currently studying Information Technology. I build practical, small-scale tools with Python and JavaScript — usually starting with "I wonder if I can make this?" and ending with something that actually runs.
 
-I like making stuff with code, breaking stuff, figuring out why it broke, and then making something else.
+Desenvolvedor no Brasil, estudando Tecnologia da Informação. Gosto de criar ferramentas práticas com Python e JavaScript, transformando ideias simples em coisas que realmente funcionam.
 
-Currently studying **IT** and messing around with:
+## Tech / Tecnologias
 
-- 💻 Web development
-- 🐍 Python
-- ⚛️ React
-- 🟨 JavaScript
-- 🟢 Node.js
-- 🐙 Git & GitHub
+- Python · JavaScript · Node.js
+- React · Web development / desenvolvimento web
+- Git & GitHub
 
-## 🔨 What I'm doing
+## Selected projects / Projetos selecionados
 
-- Building random projects
-- Learning new technologies
-- Trying to actually finish the things I start
-- Turning dumb ideas into functional software
+- **[dicekick](https://github.com/SSratedcoder/dicekick)** — Discord dice-rolling bot with math expressions, saved presets and roll history (JavaScript).  
+  Bot de Discord para rolar dados com expressões matemáticas, atalhos salvos e histórico.
+- **[whisper-pt](https://github.com/SSratedcoder/whisper-pt)** — Single-script Portuguese transcription and subtitle generation with faster-whisper (Python).  
+  Script único para transcrever áudio e gerar legendas em português com faster-whisper.
 
-## 📂 Some of my stuff
+## Currently / Atualmente
 
-Most of the repositories here are projects, experiments, studies and things I built because I thought:
+Studying IT and building projects to learn new technologies.  
+Estudando TI e criando projetos para aprender novas tecnologias.
 
-> "I wonder if I can make this."
+## Contact / Contato
 
-Sometimes I can.
-
-Sometimes I absolutely cannot.
-
-## 📫 Contact
-
-**GitHub:** [@SSratedcoder](https://github.com/SSratedcoder)  
-**Email:** mtgrqwss@gmail.com
+- GitHub: [@SSratedcoder](https://github.com/SSratedcoder)
+- Email: mtgrqwss@gmail.com
